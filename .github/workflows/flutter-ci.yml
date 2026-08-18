@@ -1,0 +1,17 @@
+name: Flutter CI
+on:
+  push:
+  pull_request:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: python3 tools/static_verify.py
+      - run: flutter analyze
+      - run: flutter test

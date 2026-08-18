@@ -1,0 +1,1424 @@
+{
+    "contractVersion": "1.0.0",
+    "apiVersion": "v1",
+    "basePath": "/api/v1",
+    "routeCount": 109,
+    "sha256": "ecc306315fe3ba68fe00e6ef6d673d3b40b85a6b90fad44151fca268d07489b8",
+    "routes": [
+        {
+            "methods": [
+                "DELETE"
+            ],
+            "path": "/api/v1/account/delete-request",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Account\\AccountController@cancel",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/account/delete-request",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Account\\AccountController@status",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/account/delete-request",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Account\\AccountController@requestDeletion",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "DELETE"
+            ],
+            "path": "/api/v1/account/deletion",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Account\\AccountController@cancel",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/account/deletion",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Account\\AccountController@status",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/account/deletion",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Account\\AccountController@requestDeletion",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/auth/login",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Auth\\AuthController@login",
+            "auth": false,
+            "middleware": [
+                "api",
+                "throttle:api",
+                "throttle:auth"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/auth/logout",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Auth\\AuthController@logout",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/auth/logout-all",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Auth\\AuthController@logoutAll",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/auth/me",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Auth\\AuthController@me",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/auth/password/change",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Auth\\AuthController@changePassword",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/auth/realtime-ticket",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Realtime\\RealtimeController@ticket",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/auth/recovery-code/regenerate",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Auth\\AuthController@regenerateRecoveryCode",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/auth/recovery/reset",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Auth\\AuthController@recoveryReset",
+            "auth": false,
+            "middleware": [
+                "api",
+                "throttle:api",
+                "throttle:auth"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/auth/register",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Auth\\AuthController@register",
+            "auth": false,
+            "middleware": [
+                "api",
+                "throttle:api",
+                "throttle:auth"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/auth/register-with-invite",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Auth\\AuthController@registerWithInvite",
+            "auth": false,
+            "middleware": [
+                "api",
+                "throttle:api",
+                "throttle:auth"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/auth/sessions",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Auth\\AuthController@sessions",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "DELETE"
+            ],
+            "path": "/api/v1/auth/sessions/{sessionId}",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Auth\\AuthController@revokeSession",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/bootstrap",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Bootstrap\\BootstrapController",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/calls",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Calls\\CallController@start",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/calls/config",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Calls\\CallController@config",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/calls/pending",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Calls\\CallController@pending",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/calls/{id}",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Calls\\CallController@state",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/calls/{id}/answer",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Calls\\CallController@answer",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/calls/{id}/end",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Calls\\CallController@end",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/calls/{id}/reject",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Calls\\CallController@reject",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PUT"
+            ],
+            "path": "/api/v1/devices/push-token",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@push",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "DELETE"
+            ],
+            "path": "/api/v1/devices/{deviceId}/push-token",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@removePush",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/export/json",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Export\\ExportController@json",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/export/pdf",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Export\\ExportController@pdf",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/exports/json",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Export\\ExportController@json",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/exports/pdf",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Export\\ExportController@pdf",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/health",
+            "action": "App\\Http\\Controllers\\Api\\V1\\HealthController",
+            "auth": false,
+            "middleware": [
+                "api",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/invites",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Auth\\InviteController@create",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/invites/{code}",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Auth\\InviteController@preview",
+            "auth": false,
+            "middleware": [
+                "api",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "DELETE"
+            ],
+            "path": "/api/v1/invites/{inviteId}",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Auth\\InviteController@revoke",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/me",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Profile\\ProfileController@show",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PATCH"
+            ],
+            "path": "/api/v1/me/appearance",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Profile\\ProfileController@updateAppearance",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/me/bootstrap",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Bootstrap\\BootstrapController",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PATCH"
+            ],
+            "path": "/api/v1/me/profile",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Profile\\ProfileController@update",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/media/intents",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Media\\MediaController@intent",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/media/upload-intents",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Media\\MediaController@intent",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "DELETE"
+            ],
+            "path": "/api/v1/media/{mediaId}",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Media\\MediaController@destroy",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/media/{mediaId}/access",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Media\\MediaController@access",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/media/{mediaId}/complete",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Media\\MediaController@complete",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/media/{mediaId}/content",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Media\\MediaController@content",
+            "auth": false,
+            "middleware": [
+                "api",
+                "signed",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PUT"
+            ],
+            "path": "/api/v1/media/{mediaId}/upload",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Media\\MediaController@upload",
+            "auth": false,
+            "middleware": [
+                "api",
+                "signed",
+                "throttle:api",
+                "throttle:media-upload"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/memories",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Memory\\MemoryController@index",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/memories",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Memory\\MemoryController@store",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "DELETE"
+            ],
+            "path": "/api/v1/memories/{id}",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Memory\\MemoryController@destroy",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/memories/{id}",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Memory\\MemoryController@show",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PATCH"
+            ],
+            "path": "/api/v1/memories/{id}",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Memory\\MemoryController@update",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/memories/{id}/comments",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Memory\\MemoryController@comment",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "DELETE"
+            ],
+            "path": "/api/v1/memories/{id}/comments/{commentId}",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Memory\\MemoryController@deleteComment",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PUT"
+            ],
+            "path": "/api/v1/memories/{id}/reaction",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Memory\\MemoryController@react",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/messages",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Chat\\ChatController@index",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/messages",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Chat\\ChatController@store",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/messages/read",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Chat\\ChatController@read",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/messages/search",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Chat\\ChatController@search",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/messages/unread-count",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Chat\\ChatController@unread",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "DELETE"
+            ],
+            "path": "/api/v1/messages/{id}",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Chat\\ChatController@destroy",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PUT"
+            ],
+            "path": "/api/v1/messages/{id}/reaction",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Chat\\ChatController@react",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/notification-preferences",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@preferences",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PATCH"
+            ],
+            "path": "/api/v1/notification-preferences",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@updatePreferences",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/notifications",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@index",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "DELETE"
+            ],
+            "path": "/api/v1/notifications/read",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@deleteRead",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/notifications/read-all",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@readAll",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PUT"
+            ],
+            "path": "/api/v1/notifications/read-all",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@readAll",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/notifications/unread-count",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@unread",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "DELETE"
+            ],
+            "path": "/api/v1/notifications/{id}",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@destroy",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PUT"
+            ],
+            "path": "/api/v1/notifications/{id}/reaction",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@react",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PATCH"
+            ],
+            "path": "/api/v1/notifications/{id}/read",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@read",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PUT"
+            ],
+            "path": "/api/v1/notifications/{id}/read",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@read",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/payments",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Billing\\BillingController@create",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/payments/payhere/notify",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Billing\\BillingController@webhook",
+            "auth": false,
+            "middleware": [
+                "api",
+                "throttle:api",
+                "throttle:payment-webhook"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/payments/test/complete",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Billing\\BillingController@testComplete",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/payments/{id}",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Billing\\BillingController@status",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/payments/{id}/status",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Billing\\BillingController@status",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/pings",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@ping",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/plans",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Billing\\BillingController@plans",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PUT"
+            ],
+            "path": "/api/v1/push-devices",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@push",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "DELETE"
+            ],
+            "path": "/api/v1/push-devices/{deviceId}",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Notifications\\NotificationController@removePush",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/readiness",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Readiness\\ReadinessController",
+            "auth": false,
+            "middleware": [
+                "api",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/realtime/events",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Realtime\\RealtimeController@poll",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PUT"
+            ],
+            "path": "/api/v1/realtime/presence",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Realtime\\RealtimeController@presence",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/realtime/signal",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Calls\\CallController@signal",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/realtime/ticket",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Realtime\\RealtimeController@ticket",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/search",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Search\\SearchController",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/space",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Space\\SpaceController@show",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PATCH"
+            ],
+            "path": "/api/v1/space",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Space\\SpaceController@update",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PUT"
+            ],
+            "path": "/api/v1/space/absence",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Space\\SpaceController@absence",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/space/access",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Space\\SpaceController@access",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/space/anniversary",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Space\\SpaceController@anniversary",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/space/archive",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Space\\SpaceController@archive",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/space/checkin",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Space\\SpaceController@checkin",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/space/checkins",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Space\\SpaceController@checkin",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/space/disconnect-partner",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Space\\SpaceController@disconnect",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/space/streak",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Space\\SpaceController@streak",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PUT"
+            ],
+            "path": "/api/v1/space/theme",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Space\\SpaceController@applyTheme",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/space/trial/start",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Space\\SpaceController@trial",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/themes",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Space\\SpaceController@themes",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/together-room",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Together\\TogetherController@state",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/together-room/control",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Together\\TogetherController@control",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PUT"
+            ],
+            "path": "/api/v1/together-room/media",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Together\\TogetherController@media",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/together/control",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Together\\TogetherController@control",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/together/history",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Together\\TogetherController@history",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "PUT"
+            ],
+            "path": "/api/v1/together/media",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Together\\TogetherController@media",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "GET"
+            ],
+            "path": "/api/v1/together/state",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Together\\TogetherController@state",
+            "auth": true,
+            "middleware": [
+                "api",
+                "auth:sanctum",
+                "throttle:api"
+            ]
+        },
+        {
+            "methods": [
+                "POST"
+            ],
+            "path": "/api/v1/webhooks/payhere",
+            "action": "App\\Http\\Controllers\\Api\\V1\\Billing\\BillingController@webhook",
+            "auth": false,
+            "middleware": [
+                "api",
+                "throttle:api",
+                "throttle:payment-webhook"
+            ]
+        }
+    ]
+}

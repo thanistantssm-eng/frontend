@@ -1,0 +1,37 @@
+WhileAway Flutter Frontend v1 - Verification Report
+Generated: 2026-08-18
+
+SOURCE CONTRACTS
+- UI hierarchy: 93 distinct screens/sheets/system states.
+- Frozen backend API: 109 /api/v1 routes.
+- Backend contract SHA-256 marker: ecc306315fe3ba68fe00e6ef6d673d3b40b85a6b90fad44151fca268d07489b8
+
+STATIC VERIFICATION
+STATIC VERIFY: PASS
+ - hierarchy routes: 93/93
+ - frozen API routes: 109/109
+ - local imports: OK
+ - Dart delimiter scan: OK
+- Concrete WhileAwayApi HTTP wrappers checked against frozen manifest: 86
+- Method/path contract mismatches: 0
+- Credential/private-key pattern scan hits: 0
+- Python verifier syntax check: PASS
+
+TOOLCHAIN STATUS
+- Flutter SDK: NOT INSTALLED in this sandbox.
+- Dart SDK: NOT INSTALLED in this sandbox.
+- Therefore flutter pub get / flutter analyze / flutter test / flutter run were NOT executed here.
+- This report does not claim device/runtime certification.
+
+TARGET-MACHINE VALIDATION
+1. Run tools/bootstrap-platforms.ps1 on Windows (or bootstrap-platforms.sh on macOS/Linux).
+2. Add required Firebase client configuration if push notifications are enabled.
+3. flutter pub get
+4. flutter analyze
+5. flutter test
+6. flutter run --dart-define=API_BASE_URL=<reachable-backend-origin>
+
+KNOWN EXTERNAL/CONTRACT LIMITATIONS
+- Firebase Android/iOS client config was not supplied, so no secrets were invented; FCM registration hooks/UI are present but native push requires those files.
+- Frozen backend contract has archive/disconnect space operations but no direct Delete Shared Space endpoint; the Flutter flow avoids inventing a destructive API.
+- Native camera/microphone/WebRTC/media behavior must be validated on a real Android/iOS target after platform bootstrap.
